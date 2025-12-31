@@ -1,0 +1,27 @@
+meta {
+  name: Create Flow
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/flows
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "name": "New Flow",
+    "status": "active",
+    "trigger": "webhook"
+  }
+}
+
+docs {
+  Create a new flow.
+}

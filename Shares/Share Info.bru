@@ -1,0 +1,19 @@
+meta {
+  name: Share Info
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/shares/info/:id
+  body: none
+  auth: none
+}
+
+params:path {
+  id: share-uuid
+}
+
+docs {
+  Retrieve public information about a share (unauthenticated).
+}

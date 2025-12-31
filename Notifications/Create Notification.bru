@@ -1,0 +1,27 @@
+meta {
+  name: Create Notification
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/notifications
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "recipient": "user-uuid",
+    "subject": "Notification Subject",
+    "message": "Notification message content"
+  }
+}
+
+docs {
+  Create a new notification.
+}

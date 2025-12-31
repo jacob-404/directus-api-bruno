@@ -1,0 +1,30 @@
+meta {
+  name: Update Item
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/items/:collection/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: your_collection
+  id: item-id
+}
+
+body:json {
+  {
+    "field_name": "updated_value"
+  }
+}
+
+docs {
+  Update an existing item.
+}

@@ -1,0 +1,24 @@
+meta {
+  name: Get Field
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/fields/:collection/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: collection_name
+  id: field_name
+}
+
+docs {
+  Retrieves the details of a single field in a collection.
+}

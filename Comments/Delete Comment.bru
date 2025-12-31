@@ -1,0 +1,23 @@
+meta {
+  name: Delete Comment
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/comments/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: comment-id
+}
+
+docs {
+  Delete a comment.
+}

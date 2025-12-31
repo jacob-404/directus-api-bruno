@@ -1,0 +1,27 @@
+meta {
+  name: Create Permission
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/permissions
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "collection": "articles",
+    "action": "read",
+    "fields": ["*"]
+  }
+}
+
+docs {
+  Create a new permission rule.
+}

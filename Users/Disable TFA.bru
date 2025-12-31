@@ -1,0 +1,25 @@
+meta {
+  name: Disable TFA
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{baseUrl}}/users/me/tfa/disable
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "otp": "123456"
+  }
+}
+
+docs {
+  Turn off two-factor authentication.
+}

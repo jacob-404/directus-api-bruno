@@ -1,0 +1,23 @@
+meta {
+  name: Get Activity
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/activity/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: activity-id
+}
+
+docs {
+  Returns a single activity action by primary key.
+}

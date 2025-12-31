@@ -1,0 +1,19 @@
+meta {
+  name: Verify Email
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/users/register/verify-email/:token
+  body: none
+  auth: none
+}
+
+params:path {
+  token: verification-token
+}
+
+docs {
+  Confirm a registered user's email address.
+}

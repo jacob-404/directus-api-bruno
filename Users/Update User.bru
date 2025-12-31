@@ -1,0 +1,29 @@
+meta {
+  name: Update User
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/users/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: user-uuid
+}
+
+body:json {
+  {
+    "first_name": "Updated Name"
+  }
+}
+
+docs {
+  Update an existing user.
+}

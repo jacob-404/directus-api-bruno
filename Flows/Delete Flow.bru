@@ -1,0 +1,23 @@
+meta {
+  name: Delete Flow
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/flows/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: flow-uuid
+}
+
+docs {
+  Delete a flow.
+}

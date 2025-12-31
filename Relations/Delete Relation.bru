@@ -1,0 +1,23 @@
+meta {
+  name: Delete Relation
+  type: http
+  seq: 6
+}
+
+delete {
+  url: {{baseUrl}}/relations/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: relation-id
+}
+
+docs {
+  Remove an existing relation.
+}

@@ -1,0 +1,24 @@
+meta {
+  name: Delete Item
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/items/:collection/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: your_collection
+  id: item-id
+}
+
+docs {
+  Delete a specific item.
+}

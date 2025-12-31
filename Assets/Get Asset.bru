@@ -1,0 +1,25 @@
+meta {
+  name: Get Asset
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/assets/:id
+  body: none
+  auth: none
+}
+
+params:path {
+  id: file-uuid
+}
+
+params:query {
+  ~key:
+  ~transforms:
+  ~download: false
+}
+
+docs {
+  Retrieve and optionally transform an asset. Supports dynamic resizing and transformations.
+}

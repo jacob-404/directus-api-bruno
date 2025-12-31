@@ -1,0 +1,23 @@
+meta {
+  name: Get Folder
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/folders/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: folder-uuid
+}
+
+docs {
+  Retrieve a specific folder by ID.
+}

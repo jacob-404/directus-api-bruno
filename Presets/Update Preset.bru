@@ -1,0 +1,29 @@
+meta {
+  name: Update Preset
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/presets/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: preset-id
+}
+
+body:json {
+  {
+    "layout": "cards"
+  }
+}
+
+docs {
+  Modify an existing preset.
+}

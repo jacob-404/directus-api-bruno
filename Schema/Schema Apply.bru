@@ -1,0 +1,25 @@
+meta {
+  name: Schema Apply
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/schema/apply
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "diff": {}
+  }
+}
+
+docs {
+  Apply schema changes from diff. Admin only.
+}

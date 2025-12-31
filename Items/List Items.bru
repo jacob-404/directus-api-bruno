@@ -1,0 +1,32 @@
+meta {
+  name: List Items
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/items/:collection
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: your_collection
+}
+
+params:query {
+  ~fields: *
+  ~limit: 10
+  ~offset: 0
+  ~sort: -date_created
+  ~filter: {}
+  ~search:
+}
+
+docs {
+  List all items from a collection.
+}

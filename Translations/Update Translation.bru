@@ -1,0 +1,29 @@
+meta {
+  name: Update Translation
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/translations/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: translation-uuid
+}
+
+body:json {
+  {
+    "string": "Updated translation"
+  }
+}
+
+docs {
+  Modify an existing translation.
+}

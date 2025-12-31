@@ -1,0 +1,29 @@
+meta {
+  name: Update Singleton
+  type: http
+  seq: 9
+}
+
+patch {
+  url: {{baseUrl}}/items/:collection/singleton
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: your_singleton_collection
+}
+
+body:json {
+  {
+    "field_name": "value"
+  }
+}
+
+docs {
+  Update singleton data.
+}

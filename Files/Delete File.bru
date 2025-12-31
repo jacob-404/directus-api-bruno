@@ -1,0 +1,23 @@
+meta {
+  name: Delete File
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/files/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: file-uuid
+}
+
+docs {
+  Delete a file.
+}

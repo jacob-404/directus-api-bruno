@@ -1,0 +1,19 @@
+meta {
+  name: Directus API
+}
+
+auth {
+  mode: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+vars {
+  baseUrl: https://your-directus-instance.com
+}
+
+vars:secret [
+  access_token
+]

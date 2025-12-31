@@ -1,0 +1,27 @@
+meta {
+  name: Create Translation
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/translations
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "key": "my_translation_key",
+    "language": "en-US",
+    "string": "Translated text"
+  }
+}
+
+docs {
+  Create a new translation.
+}

@@ -1,0 +1,19 @@
+meta {
+  name: GraphQL Schema
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/server/specs/graphql
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+docs {
+  Retrieves the GraphQL Schema Definition Language for the current project.
+}

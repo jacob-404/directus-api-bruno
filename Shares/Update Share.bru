@@ -1,0 +1,29 @@
+meta {
+  name: Update Share
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/shares/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: share-uuid
+}
+
+body:json {
+  {
+    "name": "Updated Share Name"
+  }
+}
+
+docs {
+  Update a share.
+}

@@ -1,0 +1,27 @@
+meta {
+  name: Create Relation
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/relations
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "collection": "articles",
+    "field": "author",
+    "related_collection": "users"
+  }
+}
+
+docs {
+  Create a new relation.
+}

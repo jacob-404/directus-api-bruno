@@ -1,0 +1,29 @@
+meta {
+  name: Update Folder
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/folders/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: folder-uuid
+}
+
+body:json {
+  {
+    "name": "Updated Folder Name"
+  }
+}
+
+docs {
+  Modify an existing folder.
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Delete Collection
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/collections/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: collection_name
+}
+
+docs {
+  Delete a collection and all its items.
+}

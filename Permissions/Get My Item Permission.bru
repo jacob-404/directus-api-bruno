@@ -1,0 +1,24 @@
+meta {
+  name: Get My Item Permission
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/permissions/me/:collection/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: articles
+  id: item-id
+}
+
+docs {
+  Check permissions for a specific item.
+}

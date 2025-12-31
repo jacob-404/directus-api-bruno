@@ -1,0 +1,19 @@
+meta {
+  name: Get My Permissions
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/permissions/me
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+docs {
+  Check current user's permissions across all collections.
+}

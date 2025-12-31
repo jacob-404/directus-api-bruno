@@ -1,0 +1,27 @@
+meta {
+  name: Import Collection
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/utils/import/:collection
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: your_collection
+}
+
+body:multipart-form {
+  file: @file()
+}
+
+docs {
+  Import multiple records from JSON or CSV files into collections.
+}

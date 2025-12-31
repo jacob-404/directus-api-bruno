@@ -1,0 +1,19 @@
+meta {
+  name: Trigger Flow GET
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/flows/trigger/:id
+  body: none
+  auth: none
+}
+
+params:path {
+  id: flow-uuid
+}
+
+docs {
+  Execute a flow using a GET webhook trigger.
+}

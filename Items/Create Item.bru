@@ -1,0 +1,29 @@
+meta {
+  name: Create Item
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/items/:collection
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: your_collection
+}
+
+body:json {
+  {
+    "field_name": "value"
+  }
+}
+
+docs {
+  Create a new item in a collection.
+}

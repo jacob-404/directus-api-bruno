@@ -1,0 +1,29 @@
+meta {
+  name: Update Comment
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/comments/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: comment-id
+}
+
+body:json {
+  {
+    "comment": "Updated comment text"
+  }
+}
+
+docs {
+  Update a comment.
+}

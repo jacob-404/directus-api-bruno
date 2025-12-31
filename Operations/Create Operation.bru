@@ -1,0 +1,28 @@
+meta {
+  name: Create Operation
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/operations
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "name": "New Operation",
+    "key": "new_operation",
+    "type": "log",
+    "flow": "flow-uuid"
+  }
+}
+
+docs {
+  Create a new operation.
+}

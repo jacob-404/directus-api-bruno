@@ -1,0 +1,25 @@
+meta {
+  name: Trigger Flow POST
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/flows/trigger/:id
+  body: json
+  auth: none
+}
+
+params:path {
+  id: flow-uuid
+}
+
+body:json {
+  {
+    "key": "value"
+  }
+}
+
+docs {
+  Execute a flow using a POST webhook trigger.
+}

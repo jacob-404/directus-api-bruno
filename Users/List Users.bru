@@ -1,0 +1,27 @@
+meta {
+  name: List Users
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/users
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:query {
+  ~fields: *
+  ~limit: 10
+  ~offset: 0
+  ~sort: -date_created
+  ~filter: {}
+}
+
+docs {
+  List all users that exist in Directus.
+}

@@ -1,0 +1,26 @@
+meta {
+  name: Create Folder
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/folders
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "name": "New Folder",
+    "parent": null
+  }
+}
+
+docs {
+  Create a new folder.
+}

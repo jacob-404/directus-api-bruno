@@ -1,0 +1,23 @@
+meta {
+  name: Delete Share
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/shares/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: share-uuid
+}
+
+docs {
+  Delete a share.
+}

@@ -1,0 +1,29 @@
+meta {
+  name: Update Role
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/roles/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: role-uuid
+}
+
+body:json {
+  {
+    "name": "Updated Role Name"
+  }
+}
+
+docs {
+  Update an existing role.
+}

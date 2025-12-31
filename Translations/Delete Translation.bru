@@ -1,0 +1,23 @@
+meta {
+  name: Delete Translation
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/translations/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: translation-uuid
+}
+
+docs {
+  Delete a translation.
+}

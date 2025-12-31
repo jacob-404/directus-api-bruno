@@ -1,0 +1,28 @@
+meta {
+  name: Import File
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/files/import
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "url": "https://example.com/image.jpg",
+    "data": {
+      "title": "Imported Image"
+    }
+  }
+}
+
+docs {
+  Import a file from external URL.
+}

@@ -1,0 +1,22 @@
+meta {
+  name: Share Auth
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/shares/auth
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "share": "share-uuid",
+    "password": "optional-password"
+  }
+}
+
+docs {
+  Authenticate as a share user and obtain access tokens.
+}

@@ -1,0 +1,25 @@
+meta {
+  name: Generate Hash
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/utils/hash/generate
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "string": "string-to-hash"
+  }
+}
+
+docs {
+  Generate a hash for a given string.
+}

@@ -1,0 +1,19 @@
+meta {
+  name: List All Fields
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/fields
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+docs {
+  Returns a list of all fields available in the project.
+}

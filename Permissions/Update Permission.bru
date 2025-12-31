@@ -1,0 +1,29 @@
+meta {
+  name: Update Permission
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/permissions/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: permission-id
+}
+
+body:json {
+  {
+    "fields": ["id", "title", "content"]
+  }
+}
+
+docs {
+  Update a permission rule.
+}

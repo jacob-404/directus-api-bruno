@@ -1,0 +1,30 @@
+meta {
+  name: Sort Items
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/utils/sort/:collection
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: your_collection
+}
+
+body:json {
+  {
+    "item": "item-id",
+    "to": "target-item-id"
+  }
+}
+
+docs {
+  Reorganize item ordering within a collection.
+}

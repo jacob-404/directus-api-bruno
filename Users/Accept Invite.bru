@@ -1,0 +1,22 @@
+meta {
+  name: Accept Invite
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{baseUrl}}/users/invite/accept
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "token": "invite-token",
+    "password": "new-password"
+  }
+}
+
+docs {
+  Activate an invited user account with token and password.
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Get Relation
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/relations/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: relation-id
+}
+
+docs {
+  Retrieve a single relation by identifier.
+}

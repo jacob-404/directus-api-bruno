@@ -1,0 +1,29 @@
+meta {
+  name: Update Notification
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/notifications/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: notification-id
+}
+
+body:json {
+  {
+    "status": "archived"
+  }
+}
+
+docs {
+  Modify an existing notification.
+}

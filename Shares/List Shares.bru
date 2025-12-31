@@ -1,0 +1,19 @@
+meta {
+  name: List Shares
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/shares
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+docs {
+  List all shares in Directus.
+}

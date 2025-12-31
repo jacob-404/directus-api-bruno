@@ -1,0 +1,31 @@
+meta {
+  name: Update Relation
+  type: http
+  seq: 5
+}
+
+patch {
+  url: {{baseUrl}}/relations/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: relation-id
+}
+
+body:json {
+  {
+    "meta": {
+      "one_field": "articles"
+    }
+  }
+}
+
+docs {
+  Modify an existing relation.
+}

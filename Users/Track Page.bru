@@ -1,0 +1,25 @@
+meta {
+  name: Track Page
+  type: http
+  seq: 15
+}
+
+patch {
+  url: {{baseUrl}}/users/me/track/page
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "page": "/content/articles"
+  }
+}
+
+docs {
+  Record the user's last visited page.
+}

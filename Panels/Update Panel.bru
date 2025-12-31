@@ -1,0 +1,29 @@
+meta {
+  name: Update Panel
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/panels/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: panel-uuid
+}
+
+body:json {
+  {
+    "name": "Updated Panel"
+  }
+}
+
+docs {
+  Modify an existing panel.
+}

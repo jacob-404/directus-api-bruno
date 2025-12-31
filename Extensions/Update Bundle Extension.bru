@@ -1,0 +1,30 @@
+meta {
+  name: Update Bundle Extension
+  type: http
+  seq: 3
+}
+
+patch {
+  url: {{baseUrl}}/extensions/:bundle/:name
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  bundle: bundle-name
+  name: extension-name
+}
+
+body:json {
+  {
+    "enabled": true
+  }
+}
+
+docs {
+  Update extension within a bundle.
+}

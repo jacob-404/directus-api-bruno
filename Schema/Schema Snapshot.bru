@@ -1,0 +1,23 @@
+meta {
+  name: Schema Snapshot
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/schema/snapshot
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:query {
+  ~export: json
+}
+
+docs {
+  Retrieve the current database schema. Admin only.
+}

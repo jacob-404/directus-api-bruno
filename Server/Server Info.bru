@@ -1,0 +1,23 @@
+meta {
+  name: Server Info
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/server/info
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:query {
+  ~super_admin_token:
+}
+
+docs {
+  Get detailed information about the project server. Admin access required.
+}

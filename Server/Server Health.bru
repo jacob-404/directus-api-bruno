@@ -1,0 +1,15 @@
+meta {
+  name: Server Health
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/server/health
+  body: none
+  auth: none
+}
+
+docs {
+  Shows general health status for the server and all connected services.
+}

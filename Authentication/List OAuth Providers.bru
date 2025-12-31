@@ -1,0 +1,15 @@
+meta {
+  name: List OAuth Providers
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/auth/oauth
+  body: none
+  auth: none
+}
+
+docs {
+  List all configured OAuth providers.
+}

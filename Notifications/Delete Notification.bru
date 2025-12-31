@@ -1,0 +1,23 @@
+meta {
+  name: Delete Notification
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/notifications/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: notification-id
+}
+
+docs {
+  Delete a notification.
+}

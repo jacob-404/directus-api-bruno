@@ -1,0 +1,27 @@
+meta {
+  name: Create Share
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/shares
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "collection": "articles",
+    "item": "item-id",
+    "name": "Public Share"
+  }
+}
+
+docs {
+  Create a new share.
+}

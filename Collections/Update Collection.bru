@@ -1,0 +1,32 @@
+meta {
+  name: Update Collection
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/collections/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: collection_name
+}
+
+body:json {
+  {
+    "meta": {
+      "icon": "folder",
+      "note": "Updated note"
+    }
+  }
+}
+
+docs {
+  Update collection metadata.
+}

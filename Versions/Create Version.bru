@@ -1,0 +1,27 @@
+meta {
+  name: Create Version
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/versions
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "collection": "articles",
+    "item": "item-id",
+    "name": "Draft v1"
+  }
+}
+
+docs {
+  Create a new content version.
+}

@@ -1,0 +1,26 @@
+meta {
+  name: Verify Hash
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/utils/hash/verify
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "string": "string-to-verify",
+    "hash": "hash-to-check"
+  }
+}
+
+docs {
+  Confirm whether a string matches an existing hash.
+}

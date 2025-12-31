@@ -1,0 +1,32 @@
+meta {
+  name: Update Field
+  type: http
+  seq: 5
+}
+
+patch {
+  url: {{baseUrl}}/fields/:collection/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: collection_name
+  id: field_name
+}
+
+body:json {
+  {
+    "meta": {
+      "note": "Updated field note"
+    }
+  }
+}
+
+docs {
+  Update an existing field's configuration.
+}

@@ -1,0 +1,29 @@
+meta {
+  name: Update Operation
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/operations/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: operation-uuid
+}
+
+body:json {
+  {
+    "name": "Updated Operation"
+  }
+}
+
+docs {
+  Modify an existing operation.
+}

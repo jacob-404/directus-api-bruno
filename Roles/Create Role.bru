@@ -1,0 +1,27 @@
+meta {
+  name: Create Role
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/roles
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "name": "New Role",
+    "icon": "supervised_user_circle",
+    "description": "Role description"
+  }
+}
+
+docs {
+  Create a new role.
+}

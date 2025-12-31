@@ -1,0 +1,23 @@
+meta {
+  name: Get Translation
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/translations/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: translation-uuid
+}
+
+docs {
+  Retrieve a specific translation by ID.
+}

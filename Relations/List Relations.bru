@@ -1,0 +1,19 @@
+meta {
+  name: List Relations
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/relations
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+docs {
+  List all relations that exist in Directus.
+}

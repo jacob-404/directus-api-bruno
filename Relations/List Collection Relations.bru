@@ -1,0 +1,23 @@
+meta {
+  name: List Collection Relations
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/relations/:collection
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: collection_name
+}
+
+docs {
+  List relations within a specific collection.
+}

@@ -1,0 +1,26 @@
+meta {
+  name: List Files
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/files
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:query {
+  ~fields: *
+  ~limit: 10
+  ~offset: 0
+  ~sort: -uploaded_on
+}
+
+docs {
+  List all files that exist in Directus.
+}

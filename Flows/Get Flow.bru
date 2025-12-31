@@ -1,0 +1,23 @@
+meta {
+  name: Get Flow
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/flows/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: flow-uuid
+}
+
+docs {
+  Retrieve a specific flow by ID.
+}

@@ -1,0 +1,19 @@
+meta {
+  name: List Extensions
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/extensions
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+docs {
+  List installed extensions and their configuration.
+}

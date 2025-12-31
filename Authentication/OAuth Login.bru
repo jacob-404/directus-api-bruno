@@ -1,0 +1,19 @@
+meta {
+  name: OAuth Login
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/auth/oauth/:provider
+  body: none
+  auth: none
+}
+
+params:path {
+  provider: github
+}
+
+docs {
+  Initiate OAuth authentication flow with specified provider.
+}

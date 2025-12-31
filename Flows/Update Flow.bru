@@ -1,0 +1,29 @@
+meta {
+  name: Update Flow
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/flows/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: flow-uuid
+}
+
+body:json {
+  {
+    "name": "Updated Flow Name"
+  }
+}
+
+docs {
+  Modify an existing flow.
+}

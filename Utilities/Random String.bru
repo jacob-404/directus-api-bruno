@@ -1,0 +1,23 @@
+meta {
+  name: Random String
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/utils/random/string
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:query {
+  ~length: 32
+}
+
+docs {
+  Returns a random string of given length.
+}

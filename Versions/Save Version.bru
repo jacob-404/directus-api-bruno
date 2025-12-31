@@ -1,0 +1,29 @@
+meta {
+  name: Save Version
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/versions/:id/save
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: version-uuid
+}
+
+body:json {
+  {
+    "title": "Updated Title"
+  }
+}
+
+docs {
+  Save changes to a version.
+}

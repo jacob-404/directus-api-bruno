@@ -1,0 +1,26 @@
+meta {
+  name: Invite User
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/users/invite
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "email": "invited@example.com",
+    "role": "role-uuid"
+  }
+}
+
+docs {
+  Invite a user to this project via email.
+}

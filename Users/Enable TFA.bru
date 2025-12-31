@@ -1,0 +1,26 @@
+meta {
+  name: Enable TFA
+  type: http
+  seq: 12
+}
+
+post {
+  url: {{baseUrl}}/users/me/tfa/enable
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "otp": "123456",
+    "secret": "tfa-secret"
+  }
+}
+
+docs {
+  Activate two-factor authentication.
+}

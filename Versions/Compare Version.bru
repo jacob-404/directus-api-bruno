@@ -1,0 +1,23 @@
+meta {
+  name: Compare Version
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/versions/:id/compare
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: version-uuid
+}
+
+docs {
+  Compare version against main item.
+}

@@ -1,0 +1,34 @@
+meta {
+  name: Create Field
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/fields/:collection
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: collection_name
+}
+
+body:json {
+  {
+    "field": "new_field",
+    "type": "string",
+    "meta": {
+      "interface": "input"
+    },
+    "schema": {}
+  }
+}
+
+docs {
+  Create a new field in a collection.
+}

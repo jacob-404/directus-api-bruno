@@ -1,0 +1,27 @@
+meta {
+  name: Delete Multiple Items
+  type: http
+  seq: 7
+}
+
+delete {
+  url: {{baseUrl}}/items/:collection
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: your_collection
+}
+
+body:json {
+  ["id1", "id2", "id3"]
+}
+
+docs {
+  Delete multiple items at once.
+}

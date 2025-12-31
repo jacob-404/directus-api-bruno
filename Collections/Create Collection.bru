@@ -1,0 +1,29 @@
+meta {
+  name: Create Collection
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/collections
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "collection": "new_collection",
+    "schema": {},
+    "meta": {
+      "icon": "box"
+    }
+  }
+}
+
+docs {
+  Create a new collection.
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Delete Permission
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/permissions/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: permission-id
+}
+
+docs {
+  Delete a permission rule.
+}

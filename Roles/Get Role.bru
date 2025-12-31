@@ -1,0 +1,23 @@
+meta {
+  name: Get Role
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/roles/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: role-uuid
+}
+
+docs {
+  Retrieve a specific role by ID.
+}

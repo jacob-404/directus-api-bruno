@@ -1,0 +1,19 @@
+meta {
+  name: Get Current User
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/users/me
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+docs {
+  Fetch the currently authenticated user's profile.
+}

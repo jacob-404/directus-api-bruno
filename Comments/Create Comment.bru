@@ -1,0 +1,27 @@
+meta {
+  name: Create Comment
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/comments
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "collection": "articles",
+    "item": "item-id",
+    "comment": "This is my comment"
+  }
+}
+
+docs {
+  Create a new comment on an item.
+}

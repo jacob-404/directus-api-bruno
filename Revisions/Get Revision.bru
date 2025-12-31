@@ -1,0 +1,23 @@
+meta {
+  name: Get Revision
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/revisions/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: revision-id
+}
+
+docs {
+  Retrieve an existing revision by its primary key.
+}

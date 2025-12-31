@@ -1,0 +1,29 @@
+meta {
+  name: Update Extension
+  type: http
+  seq: 2
+}
+
+patch {
+  url: {{baseUrl}}/extensions/:name
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  name: extension-name
+}
+
+body:json {
+  {
+    "enabled": true
+  }
+}
+
+docs {
+  Update extension settings.
+}

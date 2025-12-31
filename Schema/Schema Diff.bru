@@ -1,0 +1,27 @@
+meta {
+  name: Schema Diff
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/schema/diff
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "collections": [],
+    "fields": [],
+    "relations": []
+  }
+}
+
+docs {
+  Compare current schema against a provided snapshot. Admin only.
+}

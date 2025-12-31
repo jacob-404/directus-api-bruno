@@ -1,0 +1,19 @@
+meta {
+  name: List Operations
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/operations
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+docs {
+  List all operations that exist in Directus.
+}

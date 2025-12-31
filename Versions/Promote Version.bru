@@ -1,0 +1,27 @@
+meta {
+  name: Promote Version
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/versions/:id/promote
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: version-uuid
+}
+
+body:json {
+  {}
+}
+
+docs {
+  Promote version to become main version.
+}

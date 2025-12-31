@@ -1,0 +1,24 @@
+meta {
+  name: Delete Field
+  type: http
+  seq: 6
+}
+
+delete {
+  url: {{baseUrl}}/fields/:collection/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  collection: collection_name
+  id: field_name
+}
+
+docs {
+  Delete a field (irreversible).
+}

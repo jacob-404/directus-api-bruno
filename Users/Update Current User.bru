@@ -1,0 +1,25 @@
+meta {
+  name: Update Current User
+  type: http
+  seq: 7
+}
+
+patch {
+  url: {{baseUrl}}/users/me
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+body:json {
+  {
+    "first_name": "My New Name"
+  }
+}
+
+docs {
+  Modify the authenticated user's own profile.
+}

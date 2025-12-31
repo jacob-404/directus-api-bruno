@@ -1,0 +1,15 @@
+meta {
+  name: Server Ping
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/server/ping
+  body: none
+  auth: none
+}
+
+docs {
+  Health check - returns 'pong' to verify server connectivity.
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Delete Folder
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/folders/:id
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: folder-uuid
+}
+
+docs {
+  Delete a folder. Files will be moved to root.
+}

@@ -1,0 +1,30 @@
+meta {
+  name: Update File
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/files/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:path {
+  id: file-uuid
+}
+
+body:json {
+  {
+    "title": "Updated Title",
+    "description": "Updated description"
+  }
+}
+
+docs {
+  Update file metadata.
+}

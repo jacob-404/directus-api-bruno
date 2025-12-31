@@ -1,0 +1,26 @@
+meta {
+  name: List Activity
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/activity
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{access_token}}
+}
+
+params:query {
+  ~fields: *
+  ~limit: 50
+  ~offset: 0
+  ~sort: -timestamp
+}
+
+docs {
+  Returns a list of activity actions.
+}
